@@ -1,0 +1,1 @@
+.new-version{z-index:60;color:#fff;background:#2fae5a;border:0;border-radius:12px;padding:8px 13px;font:800 13px system-ui,sans-serif;display:none;position:fixed;bottom:12px;right:12px;box-shadow:0 3px #1b7038}body:has(.cr-start) .new-version{display:block}
