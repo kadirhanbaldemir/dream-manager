@@ -1,22 +1,41 @@
-const FILES = [[".git/COMMIT_EDITMSG","051b60c1b4"],[".git/HEAD","28d25bf82a"],[".git/config","0fe20fec8d"],[".git/description","85ab6c163d"],[".git/hooks/applypatch-msg.sample","0223497a0b"],[".git/hooks/commit-msg.sample","efc1401b0e"],[".git/hooks/fsmonitor-watchman.sample","9159720099"],[".git/hooks/post-update.sample","81765af2da"],[".git/hooks/pre-applypatch.sample","e15c5b469e"],[".git/hooks/pre-commit.sample","57185b7b9f"],[".git/hooks/pre-merge-commit.sample","d3825a7033"],[".git/hooks/pre-push.sample","ecce9c7e04"],[".git/hooks/pre-rebase.sample","4febce8677"],[".git/hooks/pre-receive.sample","a4c3d2b9c7"],[".git/hooks/prepare-commit-msg.sample","e9ddcaa418"],[".git/hooks/push-to-checkout.sample","a53d074179"],[".git/hooks/sendemail-validate.sample","44ebfc923d"],[".git/hooks/update.sample","8d5f2fa83e"],[".git/index","bf8a113a98"],[".git/info/exclude","6671fe83b7"],[".git/logs/HEAD","79cc465269"],[".git/logs/refs/heads/main","79cc465269"],[".git/logs/refs/remotes/origin/main","a0cc2475b3"],[".git/objects/00/6ed7f3d3b463a86e8c39cf8f6ce3ab6709282e","00e1fced52"],[".git/objects/06/24384fbad2ecc8f8a35a1a9e448e50bf87b3a5","9d7cfec891"],[".git/objects/0d/c822abcd116f8f4aefe74cb09a374d92303f2e","4cbd4e10e4"],[".git/objects/13/bbea0eebd9494c12b522ebd1185e4c7f21cfc4","73c8c6b478"],[".git/objects/17/06b8ea649f34513d551982641e3b3be35b4d63","f69ad446b1"],[".git/objects/1d/fe59dbfe3b3da8303c4a08afc3b07cd437d269","c541937b09"],[".git/objects/27/a8c284568f96a3b9d9caf624d2d0c073ab313d","3e9888531c"],[".git/objects/2f/d5d917e1665d670c0d85380a242375c3bb781a","dfe4bb953d"],[".git/objects/3c/14a1eb065fe7dd4bfbe26cd83c91a4303ba8d7","5129ae3a2a"],[".git/objects/40/6d6e7af269dec11eea36993887c1bbd952d0c7","5c47101f54"],[".git/objects/47/3e59080288428d0b6da826ba19324d07b191f0","93021634fd"],[".git/objects/47/8a3f0da3cee0a97bfce8b95dc029c06ad69338","8a799cbdcc"],[".git/objects/56/a9c88af06828900022de096d9fdd1dde1fe637","b4117a9cf6"],[".git/objects/61/ad082fcdf400df4696015eb7021a7f23571e58","b4b268b423"],[".git/objects/87/b3874bafbe5c26d5a43d3efd18c666a745f3b8","98ce9f74a1"],[".git/objects/93/1bb25d305ae72932d205c72e74549bd0cff016","85717dd7a6"],[".git/objects/9a/58d15c357da31d1f832e2a2602b94af6e8185d","acfaa1d8c1"],[".git/objects/9c/9fed20d07fa99fc00668c0dcc5bc8cde6eae9e","e01fbafd07"],[".git/objects/a0/cb95b2837785459ce584eb2c0aca02c41c6b2d","d6b08fbe84"],[".git/objects/aa/52fa9a859f96627bf9bd88e44f7283f97ae214","0d602e223e"],[".git/objects/cd/ed275cf9dca9561999e601d2ece268719117ea","f8e7f82cdd"],[".git/objects/cf/336e8e7604507e1fce7ad4b258424395ad277b","4a524323cd"],[".git/objects/d7/e0be8b597149460ba53f510783050468b4fb36","358321427f"],[".git/objects/dc/c84d1b6352f207465e6aca7deaf595f6a02823","759230661c"],[".git/objects/e6/2d098e836b01ab342af524ac25a0027bc90357","463dbe3835"],[".git/objects/e6/9de29bb2d1d6434b8b29ae775ad8c2e48c5391","164c5fa806"],[".git/objects/f4/8ee38f4568e6badf62fbea5e2c752d78b40533","b5d98aad75"],[".git/objects/fe/ba6ff485a02f0e1c168448a74ce98c18ede1a3","7d562cef96"],[".git/refs/heads/main","3168fe631e"],[".git/refs/remotes/origin/main","3168fe631e"],["assets/commentary-CfxjQ4Yq.js","b7b4fac64e"],["assets/index-C7pWi61o.css","98db81c205"],["assets/index-CQEHrgzC.js","2acebc106f"],["assets/main-Cor4gpQO.css","9f4eb854a7"],["assets/main-sQG6MGGu.js","bc0721ff87"],["icons/icon-180.png","d53a6165d9"],["icons/icon-192.png","feed58b10c"],["icons/icon-512.png","21f092a9de"],["./","798879e45e"],["manifest.webmanifest","933ba764f1"],["models/mannequin.glb","69591853d8"],["sounds/boo.wav","351fe07043"],["sounds/clap.wav","dd8303fbb8"],["sounds/crowd.wav","756f951cb7"],["sounds/drum.wav","d916db0f92"],["sounds/goal.wav","fa42836b02"],["sounds/ooh.wav","2d0de1ecb1"],["sounds/rain.wav","ae25716de4"],["sounds/vuvuzela.wav","80d2c28873"]];
+const FILES = [["assets/commentary-CfxjQ4Yq.js","b7b4fac64e",429394],["assets/index-B-Arpm1a.js","185ca99281",1718],["assets/index-B3hiwOFh.css","d30f2d37b2",560],["assets/main-Cor4gpQO.css","9f4eb854a7",146494],["assets/main-sQG6MGGu.js","bc0721ff87",1401163],["icons/icon-180.png","d53a6165d9",22045],["icons/icon-192.png","feed58b10c",24184],["icons/icon-512.png","21f092a9de",94001],["./","1536e4bc86",1156],["manifest.webmanifest","933ba764f1",683],["models/mannequin.glb","69591853d8",7618436],["sounds/boo.wav","351fe07043",242594],["sounds/clap.wav","dd8303fbb8",537644],["sounds/crowd.wav","756f951cb7",768044],["sounds/drum.wav","d916db0f92",547244],["sounds/goal.wav","fa42836b02",374894],["sounds/ooh.wav","2d0de1ecb1",158804],["sounds/rain.wav","ae25716de4",512044],["sounds/vuvuzela.wav","80d2c28873",640044]];
 const CACHE = 'game-files';
 const keyOf = (path, print) => { const u = new URL(path, self.registration.scope); u.search = 'v=' + print; return u.href; };
+const SIZES = new Map(FILES.map(([path, print, bytes]) => [keyOf(path, print), bytes]));
+const TOTAL = FILES.reduce((n, f) => n + f[2], 0);
 const KEYS = new Map(FILES.map(([path, print]) => [new URL(path, self.registration.scope).href, keyOf(path, print)]));
-self.addEventListener('install', e => e.waitUntil((async () => {
+const tell = async msg => { for (const c of await self.clients.matchAll({ includeUncontrolled: true, type: 'window' })) c.postMessage(msg); };
+const get = async key => {
+  for (let tries = 1; ; tries++) {
+    try {
+      const r = await fetch(key, { cache: 'reload' });
+      if (!r.ok || r.redirected) throw new Error('could not fetch ' + key);
+      return r;
+    } catch (err) { if (tries === 3) throw err; await new Promise(go => setTimeout(go, tries * 1000)); }
+  }
+};
+// brings in whatever is missing; what has arrived stays, so a broken download goes on where it stopped
+const fill = async () => {
   const cache = await caches.open(CACHE);
-  await Promise.all([...KEYS.values()].map(async key => {
-    if (await cache.match(key)) return;
-    const r = await fetch(key, { cache: 'reload' });
-    if (!r.ok || r.redirected) throw new Error('could not fetch ' + key);
-    await cache.put(key, r);
+  let done = 0;
+  const all = await Promise.allSettled([...KEYS.values()].map(async key => {
+    if (!await cache.match(key)) await cache.put(key, await get(key));
+    done += SIZES.get(key);
+    await tell({ kept: done / TOTAL });
   }));
-})()));
+  const bad = all.find(r => r.status === 'rejected');
+  if (bad) { await tell({ failed: true }); throw bad.reason; }
+};
+self.addEventListener('install', e => e.waitUntil(fill()));
 self.addEventListener('activate', e => e.waitUntil((async () => {
   const cache = await caches.open(CACHE), wanted = new Set(KEYS.values());
   for (const r of await cache.keys()) if (!wanted.has(r.url)) await cache.delete(r);
   await self.clients.claim();
 })()));
-self.addEventListener('message', e => { if (e.data === 'use-new-version') self.skipWaiting(); });
+self.addEventListener('message', e => {
+  if (e.data === 'use-new-version') self.skipWaiting();
+  if (e.data === 'check') e.waitUntil(fill().catch(() => undefined));
+});
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET') return;
   const u = new URL(e.request.url); u.search = ''; u.hash = '';
